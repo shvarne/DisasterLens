@@ -3,6 +3,7 @@ import streamlit as st
 import joblib
 import re
 import html
+import os
 
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
@@ -111,13 +112,15 @@ footer {
 
 
 # ---------------- LOAD MODEL ----------------
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 @st.cache_resource
 def load_models():
     model = joblib.load(
-        r"D:\DisasterLens\models\disasterlens_model.pkl"
+        os.path.join(BASE_DIR, "models", "disasterlens_model.pkl")
     )
     vectorizer = joblib.load(
-        r"D:\DisasterLens\models\tfidf_vectorizer.pkl"
+        os.path.join(BASE_DIR, "models", "tfidf_vectorizer.pkl")
     )
     return model, vectorizer
 
