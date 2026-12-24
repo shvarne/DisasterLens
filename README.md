@@ -9,6 +9,16 @@ During natural disasters, social media platforms contain large amounts of inform
 
 DisasterLens uses Natural Language Processing (NLP) and machine learning to automatically categorize these posts.
 
+## 🚀 Live Demo
+
+Try DisasterLens here:
+
+https://disasterlens-shreya.streamlit.app/
+
+## 💻 GitHub Repository
+
+https://github.com/shvarne/DisasterLens
+
 ## Key Features
 
 - Classifies tweets into 10 humanitarian categories.
