@@ -139,6 +139,17 @@ Ensure the trained model and TF-IDF vectorizer are available in the `models/` di
 - Explore advanced NLP models and contextual embeddings.
 - Deploy the application for public access.
 
+## Application Screenshots
+
+### Homepage
+![Homepage](screenshots/disasterlens-home.png)
+
+### Prediction Result
+![Prediction](screenshots/disasterlens-prediction.png)
+
+### Caution and Advice
+![Caution](screenshots/disasterlens-caution.png)
+
 ---
 
 **DisasterLens | NLP & Machine Learning Project**
