@@ -5,6 +5,8 @@ import re
 import html
 import os
 
+st.write("DisasterLens app started successfully!")
+
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
     page_title="DisasterLens | AI Classifier",
